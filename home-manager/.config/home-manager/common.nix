@@ -76,6 +76,7 @@
     ".config/nvim".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/nvim/.config/nvim";
     ".local/bin/scripts".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/scripts/.local/bin/scripts";
     ".config/bat/config".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/bat/.config/bat/config";
+    ".config/xkb".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/swerty_layout/.config/xkb";
   };
 
   home.sessionVariables = {

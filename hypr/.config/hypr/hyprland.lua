@@ -244,10 +244,10 @@ hl.config({
 
 hl.config({
     input = {
-        kb_layout  = "se,us",
+        kb_layout  = "se",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "ctrl:nocaps,win_space_toggle",
+        kb_options = "ctrl:nocaps,win_space_toggle,lv3:ralt_switch",
         kb_rules   = "",
 
         follow_mouse = 1,
@@ -265,45 +265,45 @@ hl.config({
 
 -- Example per-device config
     -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
-hl.device({
-    name       = "at-translated-set-2-keyboard",
-    kb_layout  = "se",
-    kb_variant = "",
-    kb_model   = "",
-    kb_options = "ctrl:nocaps,win_space_toggle",
-})
-
-hl.device({
-    name       = "wilba.tech-wt60-d-keyboard",
-    kb_layout  = "se",
-    kb_variant = "swerty",
-    kb_model   = "",
-    kb_options = "",
-})
-
-hl.device({
-    name       = "wilba.tech-wt60-d",
-    kb_layout  = "se",
-    kb_variant = "swerty",
-    kb_model   = "",
-    kb_options = "",
-})
-
-hl.device({
-    name       = "wilba.tech-wt60-d-system-control",
-    kb_layout  = "se",
-    kb_variant = "swerty",
-    kb_model   = "",
-    kb_options = "",
-})
-
-hl.device({
-    name       = "wilba.tech-wt60-d-consumer-control",
-    kb_layout  = "se",
-    kb_variant = "swerty",
-    kb_model   = "",
-    kb_options = "",
-})
+--hl.device({
+--    name       = "at-translated-set-2-keyboard",
+--    kb_layout  = "se",
+--    kb_variant = "",
+--    kb_model   = "",
+--    kb_options = "ctrl:nocaps,win_space_toggle",
+--})
+--
+--hl.device({
+--    name       = "wilba.tech-wt60-d-keyboard",
+--    kb_layout  = "se",
+--    kb_variant = "swerty",
+--    kb_model   = "",
+--    kb_options = "",
+--})
+--
+--hl.device({
+--    name       = "wilba.tech-wt60-d",
+--    kb_layout  = "se",
+--    kb_variant = "swerty",
+--    kb_model   = "",
+--    kb_options = "",
+--})
+--
+--hl.device({
+--    name       = "wilba.tech-wt60-d-system-control",
+--    kb_layout  = "se",
+--    kb_variant = "swerty",
+--    kb_model   = "",
+--    kb_options = "",
+--})
+--
+--hl.device({
+--    name       = "wilba.tech-wt60-d-consumer-control",
+--    kb_layout  = "se",
+--    kb_variant = "swerty",
+--    kb_model   = "",
+--    kb_options = "",
+--})
 
 hl.gesture({
     fingers = 3,
