@@ -57,6 +57,10 @@ in
     '';
   };
 
+  # After this, run fc-cache -f to refresh cache
+  # Then, fonts can be found using fc-list | grep -i "nerd" | grep -i "nix"
+  fonts.fontconfig.enable = true;
+
   home.file = {
     ".config/nvim".source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/nvim/.config/nvim";
 
