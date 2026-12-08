@@ -86,6 +86,9 @@ in
     ".config/systemd/user/xdg-desktop-portal-hyprland.service" = {
       source = "${pkgs.xdg-desktop-portal-hyprland}/lib/systemd/user/xdg-desktop-portal-hyprland.service";
     };
+    ".config/waybar" = {
+      source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.dotfiles/waybar/.config/waybar";
+    };
   };
 
   home.sessionVariables = {
